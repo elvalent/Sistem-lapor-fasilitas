@@ -1,0 +1,19 @@
+# Flutter bawaan - jangan diutak-atik
+.dart_tool/
+.idea/
+.vscode/
+build/
+*.log
+*.lock
+.DS_Store
+
+# Node modules - gede, jangan ke-push
+node_modules/
+
+# Firebase - CONFIDENTIAL, JANGAN KE-PUSH
+lib/firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+.env
+*.keystore
+*.jks
